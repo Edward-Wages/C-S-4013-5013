@@ -1,0 +1,112 @@
+\documentclass[a4paper, 11pt]{article}
+\usepackage{lipsum,url} 
+\usepackage{fullpage} 
+\usepackage{color}
+\usepackage{algorithm,algorithmic}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{comment}
+
+% ----- math theorem ----- %
+\usepackage{amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{claim}{Claim}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}{Definition}
+\newtheorem{exmp}{Example}[section]
+
+\usepackage{amssymb}
+
+\setlength\parindent{0pt}
+\setlength{\parskip}{10pt}
+
+\begin{document}
+
+\begin{center}
+\Large  CS4013/5013 Assignment 7
+\end{center}
+
+\vspace{10pt}
+
+In this assignment, we implement a multi-layer 
+perception (MLP) using the Python Scikit-Learn 
+library, and evaluate its classification accuracy 
+on the Diabetes data set. Detailed instruction 
+is given in the code template. 
+
+\underline{Task 1. Evaluate the Impact of Layer Size 
+on Classification Accuracy}
+
+Fix the number of layers to 5 and vary the number 
+of neurons per layer $k$. Report training error 
+and testing error versus $k$ in Figure \ref{fig:hw7a}. 
+
+Note: the figure contains two curves, one for 
+training error and the other for testing error. 
+Pick 5 values of $k$ by yourself. Aim to 
+observe both underfitting and overfitting 
+in this figure. 
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics{}
+    \caption{}
+    \label{fig:hw7a}
+\end{figure}
+
+\underline{Task 2. Evaluate the Impact of Layer Depth 
+on Classification Accuracy}
+
+Fix the number of neurons per layer to 
+a proper number (picked by yourself) and vary 
+the number of layers $m$.  Report training error 
+and testing error versus $m$ in Figure \ref{fig:hw7b}. 
+
+Note: the figure contains two curves (training 
+and testing). Pick 5 values of $m$ by yourself. 
+Aim to at least observe underfitting. 
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics{}
+    \caption{}
+    \label{fig:hw7b}
+\end{figure}
+
+\underline{Task 3.  Evaluate the Impact of Activation 
+Function on Classification Accuracy}
+
+Fix both the number of layers and the number of neurons per layer to proper numbers (picked by yourself) and vary the choice of activation functions, including (1) identity, (2) logistic, (3) tanh and (4) ReLU. Report training error 
+and testing error for each choice in Table \ref{tab:hw7}. 
+
+\begin{table}[h!]
+\centering
+\def\arraystretch{1.5}
+\setlength{\tabcolsep}{12pt}
+\begin{tabular}{c|c|c} \hline 
+\bf Activation Function 
+& \bf Training Error 
+& \bf Testing Error\\ \hline
+Identity & &\\ \hline
+Logistic & &\\ \hline
+Tanh & &\\ \hline
+ReLU & &\\ \hline
+\end{tabular}
+\end{table}
+
+\underline{Submissions Instructions}
+
+Submit `hw7.pdf' to Canvas. 
+Upload the codes that generate 
+the figures and table, including 
+
+-- hw7\_task1.py for Figure 1
+
+-- hw7\_task2.py for Figure 2
+
+-- hw7\_task3.py for Table 1 (set it to ReLU) 
+
+\end{document}
